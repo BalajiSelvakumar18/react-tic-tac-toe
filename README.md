@@ -1,5 +1,7 @@
 # React Tic-Tac-Toe
 
+**▶ Play it live: [react-tic-tac-toe-two-steel.vercel.app](https://react-tic-tac-toe-two-steel.vercel.app/)**
+
 A two-player tic-tac-toe game built with React 19 and Vite.
 
 The interesting part isn't the game — it's the state design. Rather than tracking
@@ -63,3 +65,7 @@ src/
 ## Tech stack
 
 React 19 · Vite 4 · plain CSS
+
+## Deployment
+
+Deployed on [Vercel](https://vercel.com), auto-deploying from `main`.
